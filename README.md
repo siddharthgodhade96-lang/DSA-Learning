@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0119-pascals-triangle-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0169-majority-element) |
+| [0198-house-robber](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0198-house-robber) |
 | [0219-contains-duplicate-ii](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0238-product-of-array-except-self) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0096-unique-binary-search-trees) |
 | [0119-pascals-triangle-ii](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0119-pascals-triangle-ii) |
+| [0198-house-robber](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0198-house-robber) |
 | [0509-fibonacci-number](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0509-fibonacci-number) |
 ## Stack
 |  |
