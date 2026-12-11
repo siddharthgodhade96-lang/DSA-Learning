@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0268-missing-number) |
+| [0496-next-greater-element-i](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0496-next-greater-element-i) |
 ## String
 |  |
 | ------- |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0303-range-sum-query-immutable) |
 | [0455-assign-cookies](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0455-assign-cookies) |
+| [0496-next-greater-element-i](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0496-next-greater-element-i) |
 | [0704-binary-search](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0724-find-pivot-index) |
 | [0860-lemonade-change](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0860-lemonade-change) |
@@ -154,10 +156,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0042-trapping-rain-water) |
 | [0145-binary-tree-postorder-traversal](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0145-binary-tree-postorder-traversal) |
+| [0496-next-greater-element-i](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0496-next-greater-element-i) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0042-trapping-rain-water) |
+| [0496-next-greater-element-i](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0496-next-greater-element-i) |
 ## Greedy
 |  |
 | ------- |
