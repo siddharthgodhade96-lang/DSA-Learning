@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0055-jump-game) |
+| [0063-unique-paths-ii](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0063-unique-paths-ii) |
 | [0066-plus-one](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0088-merge-sorted-array) |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0096-unique-binary-search-trees) |
 | [0119-pascals-triangle-ii](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0119-pascals-triangle-ii) |
@@ -234,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0036-valid-sudoku) |
 | [0054-spiral-matrix](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0054-spiral-matrix) |
+| [0063-unique-paths-ii](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0063-unique-paths-ii) |
 ## Binary Search
 |  |
 | ------- |
