@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0029-divide-two-integers) |
+| [0062-unique-paths](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0096-unique-binary-search-trees) |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0055-jump-game) |
+| [0062-unique-paths](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0096-unique-binary-search-trees) |
 | [0119-pascals-triangle-ii](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0119-pascals-triangle-ii) |
@@ -281,4 +283,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0455-assign-cookies) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
