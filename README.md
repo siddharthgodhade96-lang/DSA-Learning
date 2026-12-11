@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0724-find-pivot-index) |
 | [0860-lemonade-change](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0860-lemonade-change) |
+| [0931-minimum-falling-path-sum](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0931-minimum-falling-path-sum) |
 | [1480-running-sum-of-1d-array](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/1480-running-sum-of-1d-array) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/1838-frequency-of-the-most-frequent-element) |
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0213-house-robber-ii) |
 | [0509-fibonacci-number](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0509-fibonacci-number) |
+| [0931-minimum-falling-path-sum](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0931-minimum-falling-path-sum) |
 ## Stack
 |  |
 | ------- |
@@ -237,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0036-valid-sudoku) |
 | [0054-spiral-matrix](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0063-unique-paths-ii) |
+| [0931-minimum-falling-path-sum](https://github.com/siddharthgodhade96-lang/DSA-Learning/tree/master/0931-minimum-falling-path-sum) |
 ## Binary Search
 |  |
 | ------- |
